@@ -1,0 +1,10 @@
+# Simulation and build directories
+sim_build/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Test results and waveforms
+results.xml
+*.vcd
